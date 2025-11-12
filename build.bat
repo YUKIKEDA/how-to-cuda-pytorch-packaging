@@ -1,0 +1,1 @@
+python -m nuitka --standalone --include-package=torch --include-package=torchvision --include-package=torchtext main.py
